@@ -1,5 +1,9 @@
 Welcome to the bethik wiki!
 
 # Todo:
-* Button add new error
-* File handling
+* Add buttons for new errors in a sentence
+>Create a dashboard for admin to 
+ * Upload csv files
+ * Store each errors corrected by a user in another output csv file
+ * Make the admin to be able to download it in another csv file
+ 
